@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>EpiChronos – Risk Intake</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>EpiChronos</h1>
+        <p>Epigenetic Cancer Risk Screening Intake</p>
+    </section>
+
+    <div class="container">
+
+        <!-- PATIENT INFO -->
+        <section class="panel">
+            <h2>Patient Information</h2>
+
+            <div class="row">
+                <div>
+                    <label>Age</label>
+                    <input id="age" type="number" placeholder="e.g. 45" />
+                </div>
+
+                <div>
+                    <label>Sex</label>
+                    <select id="sex">
+                        <option value="">Select</option>
+                        <option value="M">Male</option>
+                        <option value="F">Female</option>
+                    </select>
+                </div>
+
+                <div class="checkbox">
+                    <input id="smoking" type="checkbox" />
+                    <label>Smoking History</label>
+                </div>
+            </div>
+        </section>
+
+        <!-- METHYLATION -->
+        <section class="panel">
+            <h2>DNA Methylation Markers (%)</h2>
+
+            <div class="grid">
+                <input id="RASSF1A" placeholder="RASSF1A" />
+                <input id="SEPT9" placeholder="SEPT9" />
+                <input id="APC" placeholder="APC" />
+                <input id="SFRP1" placeholder="SFRP1" />
+                <input id="LINE1" placeholder="LINE1" />
+            </div>
+        </section>
+
+        <!-- miRNA -->
+        <section class="panel">
+            <h2>miRNA Expression (Fold Change)</h2>
+
+            <div class="grid">
+                <input id="miR21" placeholder="miR-21" />
+                <input id="miR34a" placeholder="miR-34a" />
+                <input id="miR155" placeholder="miR-155" />
+                <input id="miR122" placeholder="miR-122" />
+            </div>
+        </section>
+
+        <!-- EPIGENETIC -->
+        <section class="panel">
+            <h2>Epigenetic Indicators</h2>
+
+            <div class="grid">
+                <input id="EpiProxy" placeholder="Epigenetic Proxy Score" />
+                <input id="G" placeholder="Global Epigenetic Score" />
+            </div>
+        </section>
+
+        <!-- ACTION -->
+        <section class="action">
+            <button class="primary-btn">Analyze Cancer Risk</button>
+            <p class="note">
+                For research and screening support only
+            </p>
+        </section>
+
+    </div>
+
+    <script src="js/input.js"></script>
+</body>
+
+</html>

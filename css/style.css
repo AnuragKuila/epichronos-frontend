@@ -1,0 +1,350 @@
+/* =====================
+   GLOBAL RESET
+===================== */
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f1f5f9;
+    color: #0f172a;
+    line-height: 1.6;
+}
+
+/* =====================
+   HERO
+===================== */
+.hero {
+    padding: 64px 20px 44px;
+    text-align: center;
+    background: linear-gradient(to bottom, #ffffff, #f8fafc);
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.hero h1 {
+    font-size: 42px;
+    letter-spacing: 0.3px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.hero p {
+    color: #475569;
+    font-size: 15px;
+}
+
+/* =====================
+   LAYOUT
+===================== */
+.container {
+    max-width: 960px;
+    margin: auto;
+    padding: 24px;
+}
+
+.center {
+    text-align: center;
+}
+
+/* =====================
+   PANELS
+===================== */
+.panel {
+    background: #ffffff;
+    padding: 34px;
+    margin-bottom: 32px;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+}
+
+.subtle-panel {
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    font-size: 14px;
+    color: #475569;
+}
+
+.panel h2 {
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-size: 22px;
+}
+
+.panel h3 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+    font-size: 13px;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* =====================
+   FORMS
+===================== */
+label {
+    font-size: 14px;
+    color: #334155;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    margin-top: 6px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* =====================
+   GRID
+===================== */
+.row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+/* =====================
+   BUTTONS
+===================== */
+.primary-btn {
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 14px 40px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.primary-btn:hover {
+    background: #1e40af;
+}
+
+.secondary-btn {
+    background: #ffffff;
+    color: #2563eb;
+    border: 1px solid #cbd5e1;
+    padding: 10px 22px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.secondary-btn:hover {
+    background: #f1f5f9;
+}
+
+/* =====================
+   RISK PANEL
+===================== */
+.risk-panel {
+    position: relative;
+    overflow: hidden;
+    border-left: 6px solid #cbd5e1;
+}
+
+.risk-panel.low {
+    background: #f0fdf4;
+    border-color: #16a34a;
+}
+
+.risk-panel.low .risk-text {
+    color: #16a34a;
+}
+
+.risk-panel.moderate {
+    background: #fffbeb;
+    border-color: #d97706;
+}
+
+.risk-panel.moderate .risk-text {
+    color: #d97706;
+}
+
+.risk-panel.high {
+    background: #fef2f2;
+    border-color: #dc2626;
+}
+
+.risk-panel.high .risk-text {
+    color: #dc2626;
+}
+
+/* =====================
+   METRICS
+===================== */
+.risk-score {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 22px;
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin-top: 32px;
+}
+
+.metric-label {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.metric-value {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* =====================
+   SIGNALS
+===================== */
+.signal {
+    background: #f8fafc;
+    padding: 22px;
+    border: 1px solid #e5e7eb;
+    border-left: 4px solid #cbd5e1;
+    border-radius: 4px;
+}
+
+.signal-label {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.signal-value {
+    font-size: 20px;
+    margin-top: 6px;
+}
+
+/* =====================
+   DISCLAIMER
+===================== */
+.disclaimer-panel {
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* =====================
+   CASE ARCHIVE SIDEBAR
+===================== */
+.case-sidebar {
+    position: fixed;
+    top: 0;
+    right: -420px;
+    width: 420px;
+    height: 100%;
+    background: #ffffff;
+    box-shadow: -4px 0 24px rgba(0, 0, 0, 0.18);
+    z-index: 1200;
+    transition: right 0.35s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.case-sidebar.open {
+    right: 0;
+}
+
+.sidebar-header {
+    padding: 18px 22px;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.case-list {
+    padding: 18px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.case-item {
+    padding: 14px;
+    margin-bottom: 14px;
+    border-left: 5px solid #cbd5e1;
+    background: #f9fafb;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.case-item.low {
+    border-color: #16a34a;
+}
+
+.case-item.moderate {
+    border-color: #d97706;
+}
+
+.case-item.high {
+    border-color: #dc2626;
+}
+
+/* =====================
+   OVERLAY
+===================== */
+.sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 1100;
+    display: none;
+}
+
+.sidebar-overlay.show {
+    display: block;
+}
+
+/* =====================
+   MODAL (KEPT, UNUSED)
+===================== */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    width: 400px;
+}
+
+.hidden {
+    display: none;
+}
+
+.checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.checkbox input[type="checkbox"] {
+    margin-top: 3px;
+}

@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../epichronos-backend"
+		},
+		{
+			"path": "../epichronos-frontend"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "epichronos-frontend"
+	}
+}

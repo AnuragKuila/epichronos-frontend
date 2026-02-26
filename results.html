@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>EpiChronos – Risk Report</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>EpiChronos Report</h1>
+        <p>Epigenetic Cancer Risk Assessment Summary</p>
+    </section>
+
+    <div class="container">
+
+        <!-- CASE META -->
+        <section class="panel subtle-panel">
+            <span id="caseMeta">Sample ID: — | Analysis Time: —</span>
+
+            <button id="openSidebar" class="secondary-btn" style="float:right;">
+                Case Archive
+            </button>
+        </section>
+
+        <!-- RISK SUMMARY -->
+        <section class="panel risk-panel">
+            <h2>Overall Risk Assessment</h2>
+
+            <div class="risk-score">
+                <span class="label">Risk Category</span>
+                <span class="value risk-text">—</span>
+            </div>
+
+            <div class="metrics">
+                <div>
+                    <span class="metric-label">Composite Risk Score</span>
+                    <span class="metric-value" id="riskScore">—</span>
+                </div>
+                <div>
+                    <span class="metric-label">Model Confidence</span>
+                    <span class="metric-value" id="confidence">—</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERPRETATION -->
+        <section class="panel">
+            <h2>Clinical Interpretation</h2>
+            <p id="interpretation">—</p>
+        </section>
+
+        <!-- EPIGENETIC AGE COMPARISON -->
+        <section class="panel">
+            <h2>Epigenetic Age Comparison</h2>
+
+            <p class="subtle">
+                Estimated epigenetic age derived from methylation patterns
+                compared against chronological age.
+            </p>
+
+            <canvas id="ageChart" height="120"></canvas>
+        </section>
+
+        <!-- SIGNAL BREAKDOWN -->
+        <section class="panel">
+            <h2>Signal Summary</h2>
+
+            <div class="grid">
+                <div class="signal">
+                    <span class="signal-label">Tumor-associated Epigenetic Signal</span>
+                    <span class="signal-value" id="tumorSignal">—</span>
+                </div>
+
+                <div class="signal">
+                    <span class="signal-label">Global Epigenetic Vulnerability</span>
+                    <span class="signal-value" id="epiSignal">—</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- DISCLAIMER -->
+        <section class="panel disclaimer-panel">
+            <p>
+                This output is intended for research and screening support only.
+                It is not a diagnostic medical report.
+            </p>
+        </section>
+
+    </div>
+
+    <script src="js/results.js"></script>
+
+    <!-- ===============================
+         CASE ARCHIVE SIDEBAR
+    ================================ -->
+    <div id="caseSidebar" class="case-sidebar">
+
+        <div class="sidebar-header">
+            <h3>Case Archive</h3>
+            <button id="closeSidebar">✕</button>
+        </div>
+
+        <div id="caseList" class="case-list">
+            <!-- Cases injected here -->
+        </div>
+
+    </div>
+
+    <!-- Overlay -->
+    <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+</body>
+
+</html>
